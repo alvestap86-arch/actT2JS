@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .numeros{
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            grid-template-rows: repeat(10, 1fr);
+            justify-self: center;
+            text-align: center;
+            gap: 5px;
+        }
+        .numero{
+            border-style: solid;
+            border-color: black;
+            background-color: aquamarine;
+            padding: 10%;
+        }
+        .amarillo{
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="numeros">
+    </div>
+    <button id="calcular">Calcular numeros casi primos</button>
+    <button id="restablecer">Restablecer celdas</button>
+    <script src="./2js/2I2.js"></script>
+</body>
+</html>
